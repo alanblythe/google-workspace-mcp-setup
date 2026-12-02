@@ -1,11 +1,9 @@
 # Google Workspace MCP Setup
 
-> [!IMPORTANT]  
-> This project is not provided by Google and does not come with any support or warranties. While the author is an employee at Google, this is a personal project and not an officially supported Google product. This project serves as a utility and reference implementation for configuring Google Workspace Managed MCP servers with Antigravity using IAM and Application Default Credentials.  
-> Though functional, you may wish to adapt the configuration and scripts to suit your organization's specific development environments.  
-
-> [!IMPORTANT]  
-> Accurate as of 11/4/2026  
+> [!IMPORTANT]
+> Accurate as of 11/4/2026.
+>
+> **Disclaimer:** I work for Google, but this is a personal open-source repository licensed under [Apache-2.0](LICENSE). This is not an officially supported Google product, and it is provided as-is without warranty.
 
 **What this is**  
 An AAIF-compliant agent skill and Antigravity plugin that configures Google's 1P Managed Google Workspace MCP servers (`drivemcp`, `gmailmcp`, `calendarmcp`, `docsmcp`, `sheetsmcp`, `slidesmcp`, `chatmcp`) for **Antigravity** (`agy`, Antigravity IDE, and Antigravity Desktop App) using implicit Application Default Credentials (`"authProviderType": "google_credentials"`) and Google Cloud IAM (`roles/mcp.toolUser`).
